@@ -5,3 +5,4 @@
 - uses Node JS v20
 
 add line to check webhook works
+add line to check job2 works
